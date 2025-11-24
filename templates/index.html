@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant API</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+        .endpoint {
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #4CAF50;
+            border-radius: 4px;
+        }
+        .method {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .get { background-color: #2196F3; color: white; }
+        .post { background-color: #4CAF50; color: white; }
+        .put { background-color: #FF9800; color: white; }
+        .delete { background-color: #f44336; color: white; }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍋 Little Lemon Restaurant API</h1>
+        <p>Welcome to the Little Lemon Restaurant API. Use the endpoints below to interact with the API.</p>
+        
+        <h2>API Endpoints</h2>
+        
+        <div class="endpoint">
+            <span class="method get">GET</span>
+            <code>/api/menu/</code> - List all menu items
+        </div>
+        
+        <div class="endpoint">
+            <span class="method get">GET</span>
+            <code>/api/menu/{id}/</code> - Get a specific menu item
+        </div>
+        
+        <div class="endpoint">
+            <span class="method post">POST</span>
+            <code>/api/menu/</code> - Create a new menu item
+        </div>
+        
+        <div class="endpoint">
+            <span class="method put">PUT</span>
+            <code>/api/menu/{id}/</code> - Update a menu item
+        </div>
+        
+        <div class="endpoint">
+            <span class="method delete">DELETE</span>
+            <code>/api/menu/{id}/</code> - Delete a menu item
+        </div>
+        
+        <div class="endpoint">
+            <span class="method get">GET</span>
+            <code>/api/bookings/</code> - List all bookings (authenticated users only)
+        </div>
+        
+        <div class="endpoint">
+            <span class="method get">GET</span>
+            <code>/api/bookings/{id}/</code> - Get a specific booking
+        </div>
+        
+        <div class="endpoint">
+            <span class="method post">POST</span>
+            <code>/api/bookings/</code> - Create a new booking
+        </div>
+        
+        <div class="endpoint">
+            <span class="method put">PUT</span>
+            <code>/api/bookings/{id}/</code> - Update a booking
+        </div>
+        
+        <div class="endpoint">
+            <span class="method delete">DELETE</span>
+            <code>/api/bookings/{id}/</code> - Delete a booking
+        </div>
+        
+        <div class="endpoint">
+            <span class="method post">POST</span>
+            <code>/api/registration/</code> - Register a new user
+        </div>
+        
+        <h2>Authentication</h2>
+        <p>Most endpoints require authentication. Use Token Authentication by including the token in the request header:</p>
+        <code>Authorization: Token {your_token_here}</code>
+        
+        <h2>Testing</h2>
+        <p>You can test the API using Insomnia REST client or any other HTTP client tool.</p>
+    </div>
+</body>
+</html>
+
